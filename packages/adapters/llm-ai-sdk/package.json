@@ -11,14 +11,14 @@
     "typecheck": "tsc --noEmit -p ."
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.104",
-    "@ai-sdk/google": "4.0.120",
-    "@ai-sdk/openai": "4.0.117",
-    "@ai-sdk/openai-compatible": "3.0.92",
+    "@ai-sdk/anthropic": "4.0.128",
+    "@ai-sdk/google": "4.0.149",
+    "@ai-sdk/openai": "4.0.144",
+    "@ai-sdk/openai-compatible": "3.0.112",
     "@askcalls/domain": "workspace:*",
-    "ai": "7.0.172"
+    "ai": "7.1.20"
   },
   "devDependencies": {
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
